@@ -11,7 +11,7 @@
     "followers": 23,
     "since": "2023",
     "own_repos": 26,
-    "stars": 8,
+    "stars": 10,
     "languages": {
       "Java": 353096,
       "TypeScript": 228444,
@@ -19,7 +19,7 @@
       "Python": 152019,
       "CSS": 16568
     },
-    "prs": 70,
-    "prs_merged": 68
+    "prs": 72,
+    "prs_merged": 70
   }
 }
